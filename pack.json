@@ -1,0 +1,14 @@
+{
+  "uuid": "garden.sandboxobstacles",
+  "name": "沙盒障碍物编辑器",
+  "description": "沙盒开局后点右侧中部「障碍物 ＋」，选择物件后点格子连续放置。支持清一层、清整格和确认清全场。点「换边」左右移动工具栏，点「收起」恢复正常操作。无需键盘。",
+  "version": "1.1.5",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "js": {
+    "entry": "scripts/main.js",
+    "startup": true,
+    "reloadable": false,
+    "requiresTrustedExecution": true
+  }
+}
